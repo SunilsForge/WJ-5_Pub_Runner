@@ -1,2 +1,0 @@
-Large file detected: shard-1/test-results/derived_scores(compounds &-c17d5-FGC-cluster-generate-report-chrome/trace.zip (171.77 MB)
-Large file detected: shard-1/playwright-report/data/a4578c6e1eb7c19423f38801cb76f3c932069b2a.zip (171.77 MB)

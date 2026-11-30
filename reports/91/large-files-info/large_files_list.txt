@@ -1,8 +1,0 @@
-Large file detected: shard-1/playwright-report/data/eaf5a7bda460bf5f30ed0f467e8247eef4ecbbe9.zip (230.15 MB)
-Large file detected: shard-1/test-results/derived_scores(compounds &-7ae5e-FGC-cluster-generate-report-chrome/trace.zip (230.15 MB)
-Large file detected: shard-2/playwright-report/data/46b73036d26cb5a5c2f4dec4eb034f8420675503.zip (283.20 MB)
-Large file detected: shard-2/test-results/derived_scores(compounds &-8656c-GIA-cluster-generate-report-chrome/trace.zip (283.20 MB)
-Large file detected: shard-3/playwright-report/data/ee33c1561efb6eb3c5d4644767a809cec1037f6c.zip (104.25 MB)
-Large file detected: shard-3/playwright-report/data/5941537c2fb1b8981ceb9a7f79e4976beda2a141.zip (125.15 MB)
-Large file detected: shard-3/test-results/test_dataExport-GIWHER_Pub-6470d-aminer-and-generate-reports-chrome/trace.zip (104.25 MB)
-Large file detected: shard-3/test-results/test_dataExport-APPROB_Pub-45b93-aminer-and-generate-reports-chrome/trace.zip (125.15 MB)

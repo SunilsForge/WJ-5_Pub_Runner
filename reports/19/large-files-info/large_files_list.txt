@@ -1,2 +1,0 @@
-Large file detected: shard-5/playwright-report/data/99e9cc060c8ac2a1345b7f5d81cf873dee0efaea.zip (186.95 MB)
-Large file detected: shard-5/test-results/derived_scores(compounds &-8656c-GIA-cluster-generate-report-chrome/trace.zip (186.95 MB)

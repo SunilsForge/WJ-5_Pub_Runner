@@ -1,2 +1,0 @@
-Large file detected: shard-1/test-results/test_dataExport-APPROB_Pub-45b93-aminer-and-generate-reports-chrome/trace.zip (121.10 MB)
-Large file detected: shard-1/playwright-report/data/7daa279b7d9c48585993ac95abc2cb7e0e527b4e.zip (121.10 MB)

@@ -1,2 +1,0 @@
-Large file detected: shard-1/playwright-report/data/75df275daf2946ebff6e5fc0a352a256aeca328f.zip (162.37 MB)
-Large file detected: shard-1/test-results/derived_scores(compounds &-90011-SKL-cluster-generate-report-chrome/trace.zip (162.37 MB)

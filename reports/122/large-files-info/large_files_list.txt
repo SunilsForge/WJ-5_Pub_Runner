@@ -1,2 +1,0 @@
-Large file detected: shard-2/test-results/derived_scores(compounds &-5b53b-BIA-cluster-generate-report-chrome/trace.zip (177.19 MB)
-Large file detected: shard-2/playwright-report/data/70f76d62b977928a20464ae91ec7dd255fcca01e.zip (177.19 MB)
