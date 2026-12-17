@@ -1,0 +1,850 @@
+{
+  "config": {
+    "argv": [
+      "/__t/node/22.23.5/x64/bin/node",
+      "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "((?=.*@Smoke)(?=.*(?:@TestDe|@DerivedScores)))|(?:@SubmittedTestAssignments)|(?:@InProgressTestAssignments)|@DashboardTestAssignments|@TestSetVerification",
+      "--project=chrome",
+      "--shard=14/20",
+      "--workers=1",
+      "--retries=0",
+      "--reporter=html,json,blob"
+    ],
+    "configFile": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/playwright.config.ts",
+    "rootDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+        "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+        "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "/.*\\.setup\\.ts/"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "chrome",
+        "name": "chrome",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "adminPortal_chrome",
+        "name": "adminPortal_chrome",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "webKit",
+        "name": "webKit",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-chromium-setup",
+        "name": "ci-chromium-setup",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "/.*\\.setup\\.ts/"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-chromium",
+        "name": "ci-chromium",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-firefox-setup",
+        "name": "ci-firefox-setup",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "/.*\\.setup\\.ts/"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-firefox",
+        "name": "ci-firefox",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-webkit-setup",
+        "name": "ci-webkit-setup",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "/.*\\.setup\\.ts/"
+        ],
+        "timeout": 600000
+      },
+      {
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "id": "ci-webkit",
+        "name": "ci-webkit",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 600000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/commit/c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "commitHash": "c9f1c6779f87cccd5daa1718c847bac54ac19388",
+            "buildHref": "https://github.com/SunilsForge/WJ-5_Pub_Runner/actions/runs/50018260961"
+          },
+          "actualWorkers": 1
+        },
+        "name": "chrome",
+        "testDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "snapshotDir": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests",
+        "testIgnore": [
+          "**/tests/explore/**"
+        ],
+        "testMatch": [
+          "**/*.spec.ts",
+          "!UnitTest/*.test.ts"
+        ],
+        "timeout": 600000,
+        "use": {
+          "actionTimeout": 60000,
+          "navigationTimeout": 60000,
+          "ignoreHTTPSErrors": true,
+          "screenshot": "only-on-failure",
+          "video": "off",
+          "trace": "retain-on-first-failure",
+          "headless": true,
+          "launchOptions": {
+            "args": [
+              "--disable-dev-shm-usage"
+            ],
+            "logger": {},
+            "slowMo": 0
+          },
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36",
+          "viewport": {
+            "width": 1920,
+            "height": 1080
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "channel": "chrome"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chrome"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html"
+      ],
+      [
+        "json"
+      ],
+      [
+        "blob"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": {
+      "current": 14,
+      "total": 20
+    },
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test_dataExport/LWIDNT_Pub.spec.ts",
+      "file": "test_dataExport/LWIDNT_Pub.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "LWIDNT.W5PA Test Data Export Automation ",
+          "file": "test_dataExport/LWIDNT_Pub.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "For Ages 4 to 5 - All correct scenario Conduct test and validate report",
+              "ok": false,
+              "tags": [
+                "LWIDNT",
+                "TestDe",
+                "Smoke",
+                "Aut_Eng_01"
+              ],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 422709,
+                      "error": {
+                        "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n",
+                        "stack": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/LWIDNT_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)",
+                        "location": {
+                          "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                          "column": 26,
+                          "line": 166
+                        },
+                        "snippet": "   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                            "column": 26,
+                            "line": 166
+                          },
+                          "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/LWIDNT_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
+                        },
+                        {
+                          "location": {
+                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                            "column": 8,
+                            "line": 1522
+                          },
+                          "message": "Error: locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('span[class=\\'loading-icon\\']') to be hidden\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:1522\n\n  1520 |     await this.page\n  1521 |       .locator(\"span[class='loading-icon']\")\n> 1522 |       .waitFor({ state: \"hidden\", timeout: 8 * 60 * 1000 });\n       |        ^\n  1523 |   }\n  1524 |\n  1525 |   async verifyAllTheColumnsAreVisible(columnHeaders: string[]) {\n    at Wj5DashboardPage.waitForLoaderToDisappear (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:1522:8)\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:165:10)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/LWIDNT_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                        },
+                        {
+                          "text": "Login successful for 04PwAut25AH\n"
+                        },
+                        {
+                          "text": "[S14:W0] Login successful for 04PwAut25AH\n"
+                        },
+                        {
+                          "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                        },
+                        {
+                          "text": "Login successful for 04PwAut25Ex_01\n"
+                        },
+                        {
+                          "text": "[S14:W0] Login successful for 04PwAut25Ex_01\n"
+                        },
+                        {
+                          "text": "Trying to add an Examinee \n\n"
+                        },
+                        {
+                          "text": "Trying to add an Examinee \n\n"
+                        },
+                        {
+                          "text": "Trying to add an Examinee \n\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "Attempt 1 for adding and assigning test to an examinee has failed. 2 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/LWIDNT_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'lxix@169'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'lxix@169'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499114290\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/LWIDNT_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
+                        },
+                        {
+                          "text": "Attempt 2 for adding and assigning test to an examinee has failed. 1 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/LWIDNT_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'lxix@181'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'lxix@181'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499259302\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/LWIDNT_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
+                        },
+                        {
+                          "text": "Attempt 3 for adding and assigning test to an examinee has failed. 0 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-12-17T09:15:27.622Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-LWIDNT_Pub-7a183-ct-test-and-validate-report-chrome/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-LWIDNT_Pub-7a183-ct-test-and-validate-report-chrome/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-LWIDNT_Pub-7a183-ct-test-and-validate-report-chrome/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                        "column": 26,
+                        "line": 166
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "1b16aa0118e4ad962b8b-0172f519d7b9708e4ced",
+              "file": "test_dataExport/LWIDNT_Pub.spec.ts",
+              "line": 16,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test_dataExport/MATRCZ_Pub.spec.ts",
+      "file": "test_dataExport/MATRCZ_Pub.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "MATRCZ.W5PA Test Data Export Automation ",
+          "file": "test_dataExport/MATRCZ_Pub.spec.ts",
+          "line": 14,
+          "column": 6,
+          "specs": [
+            {
+              "title": "For Ages 4 to 11 - All correct scenario Conduct test and validate report",
+              "ok": false,
+              "tags": [
+                "MATRCZ",
+                "TestDe",
+                "Smoke",
+                "Aut_Eng_01"
+              ],
+              "tests": [
+                {
+                  "timeout": 900000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chrome",
+                  "projectName": "chrome",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 861986,
+                      "error": {
+                        "message": "Error: Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n",
+                        "stack": "Error: Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n\n    at downloadReportFromLibrary (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/reportDownload.ts:43:109)\n    at Wj5DashboardPage.clickOnTheExamineeReportToDownload (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:719:22)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/MATRCZ_Pub.spec.ts:116:13)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)",
+                        "location": {
+                          "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/reportDownload.ts",
+                          "column": 109,
+                          "line": 43
+                        },
+                        "snippet": "   at ../utils/reportDownload.ts:43\n\n  41 |\n  42 |   const downloadButtonLocator = reportRowLocator.locator('button[aria-label=\"Download/Print\"]');\n> 43 |   await expect(downloadButtonLocator, `Download/Print for \"${expectedReportName}\" never became clickable.`).toBeEnabled(\n     |                                                                                                             ^\n  44 |     { timeout: DOWNLOAD_ENABLED_TIMEOUT_IN_MS }\n  45 |   );\n  46 |"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/reportDownload.ts",
+                            "column": 109,
+                            "line": 43
+                          },
+                          "message": "Error: Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n\n\n   at ../utils/reportDownload.ts:43\n\n  41 |\n  42 |   const downloadButtonLocator = reportRowLocator.locator('button[aria-label=\"Download/Print\"]');\n> 43 |   await expect(downloadButtonLocator, `Download/Print for \"${expectedReportName}\" never became clickable.`).toBeEnabled(\n     |                                                                                                             ^\n  44 |     { timeout: DOWNLOAD_ENABLED_TIMEOUT_IN_MS }\n  45 |   );\n  46 |\n    at downloadReportFromLibrary (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/reportDownload.ts:43:109)\n    at Wj5DashboardPage.clickOnTheExamineeReportToDownload (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:719:22)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/MATRCZ_Pub.spec.ts:116:13)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                        },
+                        {
+                          "text": "Login successful for 04PwAut25AH\n"
+                        },
+                        {
+                          "text": "[S14:W1] Login successful for 04PwAut25AH\n"
+                        },
+                        {
+                          "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                        },
+                        {
+                          "text": "Login successful for 04PwAut25Ex_01\n"
+                        },
+                        {
+                          "text": "[S14:W1] Login successful for 04PwAut25Ex_01\n"
+                        },
+                        {
+                          "text": "Trying to add an Examinee \n\n"
+                        },
+                        {
+                          "text": "Examinee ID N32299A54865\n"
+                        },
+                        {
+                          "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N32299A54865/dataFiles/Test_DataExport_AutoFilter_Template_N32299A54865.csv successfully.\n"
+                        },
+                        {
+                          "text": "Successfully added an Examinee  ID =N32299A54865 FirstName=Geovanny LastName =N32299A54865 Age = 12/17/2021\n"
+                        },
+                        {
+                          "text": "Successfully selected examinee: N32299A54865\n"
+                        },
+                        {
+                          "text": "Attempt 1: Checking accept button readiness.\n"
+                        },
+                        {
+                          "text": "Accept button is enabled. Clicking now.\n"
+                        },
+                        {
+                          "text": "Sloth icon detected. Accept process completed.\n"
+                        },
+                        {
+                          "text": "Matrices\n"
+                        },
+                        {
+                          "text": "selected ssp is = 17218|Ages 4 to 11|17219\n"
+                        },
+                        {
+                          "text": "Item Number NaN \n\n"
+                        },
+                        {
+                          "text": "Type Of test Ages 4 to 11 - All correct scenario \n\n"
+                        },
+                        {
+                          "text": "Introduction 1\n"
+                        },
+                        {
+                          "text": "Block A, Item 1\n"
+                        },
+                        {
+                          "text": "Block A, Item 2\n"
+                        },
+                        {
+                          "text": "Block A, Item 3\n"
+                        },
+                        {
+                          "text": "Block A, Item 4\n"
+                        },
+                        {
+                          "text": "Block A, Item 5\n"
+                        },
+                        {
+                          "text": "Block A, Item 6\n"
+                        },
+                        {
+                          "text": "Block A, Item 7\n"
+                        },
+                        {
+                          "text": "Block A, Item 8\n"
+                        },
+                        {
+                          "text": "Introduction 2\n"
+                        },
+                        {
+                          "text": "Sample Item A, Trial 1\n"
+                        },
+                        {
+                          "text": "Introduction 3\n"
+                        },
+                        {
+                          "text": "Sample Item B, Trial 1\n"
+                        },
+                        {
+                          "text": "Block D, Item 25\n"
+                        },
+                        {
+                          "text": "Block D, Item 26\n"
+                        },
+                        {
+                          "text": "Block D, Item 27\n"
+                        },
+                        {
+                          "text": "Block D, Item 28\n"
+                        },
+                        {
+                          "text": "Block D, Item 29\n"
+                        },
+                        {
+                          "text": "Block D, Item 30\n"
+                        },
+                        {
+                          "text": "Block D, Item 31\n"
+                        },
+                        {
+                          "text": "Block D, Item 32\n"
+                        },
+                        {
+                          "text": "{\n  \u001b[32m'Introduction 1'\u001b[39m: { RT: \u001b[33m41.539\u001b[39m, Delivered_Order: \u001b[33m0\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Block A, Item 1'\u001b[39m: { RT: \u001b[33m0.09\u001b[39m, Delivered_Order: \u001b[33m1\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 2'\u001b[39m: { RT: \u001b[33m0.09\u001b[39m, Delivered_Order: \u001b[33m2\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 3'\u001b[39m: { RT: \u001b[33m0.151\u001b[39m, Delivered_Order: \u001b[33m3\u001b[39m, Response: \u001b[32m'[B]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 4'\u001b[39m: { RT: \u001b[33m0.145\u001b[39m, Delivered_Order: \u001b[33m4\u001b[39m, Response: \u001b[32m'[A]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 5'\u001b[39m: { RT: \u001b[33m0.142\u001b[39m, Delivered_Order: \u001b[33m5\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 6'\u001b[39m: { RT: \u001b[33m0.169\u001b[39m, Delivered_Order: \u001b[33m6\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 7'\u001b[39m: { RT: \u001b[33m0.143\u001b[39m, Delivered_Order: \u001b[33m7\u001b[39m, Response: \u001b[32m'[A]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block A, Item 8'\u001b[39m: { RT: \u001b[33m0.153\u001b[39m, Delivered_Order: \u001b[33m8\u001b[39m, Response: \u001b[32m'[D]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Introduction 2'\u001b[39m: { RT: \u001b[33m25.971\u001b[39m, Delivered_Order: \u001b[33m9\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Sample Item A, Trial 1'\u001b[39m: { RT: \u001b[33m0.075\u001b[39m, Delivered_Order: \u001b[33m10\u001b[39m, Response: \u001b[32m'[B]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Introduction 3'\u001b[39m: { RT: \u001b[33m51.084\u001b[39m, Delivered_Order: \u001b[33m11\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Sample Item B, Trial 1'\u001b[39m: { RT: \u001b[33m0.104\u001b[39m, Delivered_Order: \u001b[33m12\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 25'\u001b[39m: { RT: \u001b[33m0.152\u001b[39m, Delivered_Order: \u001b[33m13\u001b[39m, Response: \u001b[32m'[D]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 26'\u001b[39m: { RT: \u001b[33m0.126\u001b[39m, Delivered_Order: \u001b[33m14\u001b[39m, Response: \u001b[32m'[C]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 27'\u001b[39m: { RT: \u001b[33m0.173\u001b[39m, Delivered_Order: \u001b[33m15\u001b[39m, Response: \u001b[32m'[A]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 28'\u001b[39m: { RT: \u001b[33m0.15\u001b[39m, Delivered_Order: \u001b[33m16\u001b[39m, Response: \u001b[32m'[B]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 29'\u001b[39m: { RT: \u001b[33m0.127\u001b[39m, Delivered_Order: \u001b[33m17\u001b[39m, Response: \u001b[32m'[D]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 30'\u001b[39m: { RT: \u001b[33m0.136\u001b[39m, Delivered_Order: \u001b[33m18\u001b[39m, Response: \u001b[32m'[A]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 31'\u001b[39m: { RT: \u001b[33m0.161\u001b[39m, Delivered_Order: \u001b[33m19\u001b[39m, Response: \u001b[32m'[A]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Block D, Item 32'\u001b[39m: { RT: \u001b[33m0.166\u001b[39m, Delivered_Order: \u001b[33m20\u001b[39m, Response: \u001b[32m'[D]'\u001b[39m, Score: \u001b[33m1\u001b[39m }\n}\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "Uploading template: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N32299A54865/dataFiles/Test_DataExport_AutoFilter_Template_N32299A54865.csv\n"
+                        },
+                        {
+                          "text": "Already on Report Library page, skipping navigation.\n"
+                        },
+                        {
+                          "text": "Looking for report row with name: Test_DataExport_AutoFilter_Template_N32299A54865\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "Uploading template: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N32299A54865/dataFiles/Test_DataExport_AutoFilter_Template_N32299A54865.csv\n"
+                        },
+                        {
+                          "text": "Already on Report Library page, skipping navigation.\n"
+                        },
+                        {
+                          "text": "Looking for report row with name: Test_DataExport_AutoFilter_Template_N32299A54865\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "Uploading template: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N32299A54865/dataFiles/Test_DataExport_AutoFilter_Template_N32299A54865.csv\n"
+                        },
+                        {
+                          "text": "Already on Report Library page, skipping navigation.\n"
+                        },
+                        {
+                          "text": "Looking for report row with name: Test_DataExport_AutoFilter_Template_N32299A54865\n"
+                        }
+                      ],
+                      "stderr": [
+                        {
+                          "text": "Row for Test_DataExport_AutoFilter_Template_N32299A54865 never reached \"Status Completed\"; proceeding with the newest matching row. Check the Status cell's aria-label if this recurs.\n"
+                        },
+                        {
+                          "text": "Attempt 1 for fetching the report failed. 2 retries left. Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "Row for Test_DataExport_AutoFilter_Template_N32299A54865 never reached \"Status Completed\"; proceeding with the newest matching row. Check the Status cell's aria-label if this recurs.\n"
+                        },
+                        {
+                          "text": "Attempt 2 for fetching the report failed. 1 retries left. Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n\n"
+                        },
+                        {
+                          "text": "Row for Test_DataExport_AutoFilter_Template_N32299A54865 never reached \"Status Completed\"; proceeding with the newest matching row. Check the Status cell's aria-label if this recurs.\n"
+                        },
+                        {
+                          "text": "Attempt 3 for fetching the report failed. 0 retries left. Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable.\n\n\u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeEnabled\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\nExpected: enabled\nReceived: disabled\nTimeout:  60000ms\n\nCall log:\n\u001b[2m  - Download/Print for \"Test_DataExport_AutoFilter_Template_N32299A54865\" never became clickable. locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]') with timeout 60000ms\u001b[22m\n\u001b[2m  - waiting for locator('div.defaultRow[role=\"row\"]:has(div.detail-cell-container[aria-label=\"Report Name Test_DataExport_AutoFilter_Template_N32299A54865\"])').first().locator('button[aria-label=\"Download/Print\"]')\u001b[22m\n\u001b[2m    123 × locator resolved to <button disabled tabindex=\"0\" role=\"gridcell\" aria-label=\"Download/Print\" class=\"link-button detail-cell-link\"> Download/Print </button>\u001b[22m\n\u001b[2m        - unexpected value \"disabled\"\u001b[22m\n\n"
+                        }
+                      ],
+                      "retry": 0,
+                      "startTime": "2026-12-17T09:22:40.336Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Generated testData Filter Template (N32299A54865)",
+                          "contentType": "text/csv",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-MATRCZ_Pub-382f9-ct-test-and-validate-report-chrome/attachments/Generated-testData-Filter-Template-N32299A54865--e700b09b99242d47ff9678d0954cf7d80767be0e.csv"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-MATRCZ_Pub-382f9-ct-test-and-validate-report-chrome/test-failed-1.png"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-MATRCZ_Pub-382f9-ct-test-and-validate-report-chrome/test-failed-2.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-MATRCZ_Pub-382f9-ct-test-and-validate-report-chrome/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-MATRCZ_Pub-382f9-ct-test-and-validate-report-chrome/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/reportDownload.ts",
+                        "column": 109,
+                        "line": 43
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "1023fc702e8326c6d1fb-afc8d7c2896998c87ed3",
+              "file": "test_dataExport/MATRCZ_Pub.spec.ts",
+              "line": 16,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-17T09:15:20.476Z",
+    "duration": 1309735.906,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}
