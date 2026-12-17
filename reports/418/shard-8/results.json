@@ -439,7 +439,7 @@
                   "workerIndex": 0,
                   "parallelIndex": 0,
                   "status": "passed",
-                  "duration": 140185,
+                  "duration": 139612,
                   "errors": [],
                   "stdout": [
                     {
@@ -455,13 +455,13 @@
                       "text": "Trying to add an examinee at URL: https://stage.riversidescore.com/\n"
                     },
                     {
-                      "text": "Examinee ID N60169A69740\n"
+                      "text": "Examinee ID N86428A69920\n"
                     },
                     {
-                      "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N60169A69740/dataFiles/Score_DataExport_AutoFilter_Template_N60169A69740.csv successfully.\n"
+                      "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N86428A69920/dataFiles/Score_DataExport_AutoFilter_Template_N86428A69920.csv successfully.\n"
                     },
                     {
-                      "text": "Successfully added an Examinee  ID =N60169A69740 FirstName=Antone LastName =N60169A69740 Age = 12/17/2024\n"
+                      "text": "Successfully added an Examinee  ID =N86428A69920 FirstName=Aylin LastName =N86428A69920 Age = 12/17/2024\n"
                     },
                     {
                       "text": "Found 62 checkboxes\n"
@@ -470,7 +470,7 @@
                       "text": "Selected test: Academic Vocabulary\n"
                     },
                     {
-                      "text": "Successfully selected examinee: N60169A69740\n"
+                      "text": "Successfully selected examinee: N86428A69920\n"
                     },
                     {
                       "text": "Academic Vocabulary\n"
@@ -496,7 +496,7 @@
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-17T09:16:30.642Z",
+                  "startTime": "2026-12-17T14:36:42.498Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -509,9 +509,9 @@
                   ],
                   "attachments": [
                     {
-                      "name": "Generated wLookUp Filter Template (N60169A69740)",
+                      "name": "Generated wLookUp Filter Template (N86428A69920)",
                       "contentType": "text/csv",
-                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-f5ab8-st-data-for-InProgress-sets-chrome/attachments/Generated-wLookUp-Filter-Template-N60169A69740--345573fd97a814af5e18c7a1c602b73671649453.csv"
+                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-f5ab8-st-data-for-InProgress-sets-chrome/attachments/Generated-wLookUp-Filter-Template-N86428A69920--e900827546f60afba427d495ba22f1d224e4d6ec.csv"
                     }
                   ]
                 }
@@ -526,7 +526,7 @@
         },
         {
           "title": "Run the test Ages 4 to 7 - 5 correct and 5 incorrect SSP1 to create test data for InProgress sets",
-          "ok": false,
+          "ok": true,
           "tags": [
             "DashboardTestAssignments_B",
             "Smoke",
@@ -552,28 +552,9 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 109932,
-                  "error": {
-                    "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n",
-                    "stack": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n    at DashBoardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/page/dashboardPage.ts:129:28)\n    at /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts:23:44",
-                    "location": {
-                      "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/page/dashboardPage.ts",
-                      "column": 28,
-                      "line": 129
-                    },
-                    "snippet": "   at ../page/dashboardPage.ts:129\n\n  127 |\n  128 |     await this.page.waitForTimeout(3000);\n> 129 |     await this.addExaminee.click();\n      |                            ^\n  130 |     await this.loadingIcon.waitFor({ state: \"hidden\" });\n  131 |     const firstName: string = faker.person.firstName();\n  132 |     await this.examineeFirstName.fill(firstName);"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/page/dashboardPage.ts",
-                        "column": 28,
-                        "line": 129
-                      },
-                      "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n\n   at ../page/dashboardPage.ts:129\n\n  127 |\n  128 |     await this.page.waitForTimeout(3000);\n> 129 |     await this.addExaminee.click();\n      |                            ^\n  130 |     await this.loadingIcon.waitFor({ state: \"hidden\" });\n  131 |     const firstName: string = faker.person.firstName();\n  132 |     await this.examineeFirstName.fill(firstName);\n    at DashBoardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/page/dashboardPage.ts:129:28)\n    at /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts:23:44"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 167578,
+                  "errors": [],
                   "stdout": [
                     {
                       "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
@@ -586,11 +567,65 @@
                     },
                     {
                       "text": "Trying to add an examinee at URL: https://stage.riversidescore.com/\n"
+                    },
+                    {
+                      "text": "Examinee ID N76568A49906\n"
+                    },
+                    {
+                      "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N76568A49906/dataFiles/Score_DataExport_AutoFilter_Template_N76568A49906.csv successfully.\n"
+                    },
+                    {
+                      "text": "Successfully added an Examinee  ID =N76568A49906 FirstName=Devonte LastName =N76568A49906 Age = 12/17/2022\n"
+                    },
+                    {
+                      "text": "Found 62 checkboxes\n"
+                    },
+                    {
+                      "text": "Selected test: Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "Successfully selected examinee: N76568A49906\n"
+                    },
+                    {
+                      "text": "Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "selected ssp is = 16478|Ages 4 to 7|\n"
+                    },
+                    {
+                      "text": "Item 1\n"
+                    },
+                    {
+                      "text": "Item 2\n"
+                    },
+                    {
+                      "text": "Item 3\n"
+                    },
+                    {
+                      "text": "Item 4\n"
+                    },
+                    {
+                      "text": "Item 5\n"
+                    },
+                    {
+                      "text": "Item 6\n"
+                    },
+                    {
+                      "text": "Item 7\n"
+                    },
+                    {
+                      "text": "Item 8\n"
+                    },
+                    {
+                      "text": "Item 9\n"
+                    },
+                    {
+                      "text": "Item 10\n"
                     }
                   ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-17T09:18:51.377Z",
+                  "startTime": "2026-12-17T14:39:02.582Z",
                   "annotations": [
                     {
                       "type": "serial",
@@ -603,24 +638,14 @@
                   ],
                   "attachments": [
                     {
-                      "name": "error-context",
-                      "contentType": "text/markdown",
-                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-6fb69-st-data-for-InProgress-sets-chrome/error-context.md"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-6fb69-st-data-for-InProgress-sets-chrome/trace.zip"
+                      "name": "Generated wLookUp Filter Template (N76568A49906)",
+                      "contentType": "text/csv",
+                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-6fb69-st-data-for-InProgress-sets-chrome/attachments/Generated-wLookUp-Filter-Template-N76568A49906--270499415081b999acfd6ee4395400005b7923c9.csv"
                     }
-                  ],
-                  "errorLocation": {
-                    "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/page/dashboardPage.ts",
-                    "column": 28,
-                    "line": 129
-                  }
+                  ]
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "ed18dc26dc5c1351a836-916a453762de36db6ee2",
@@ -638,7 +663,7 @@
           ],
           "tests": [
             {
-              "timeout": 600000,
+              "timeout": 900000,
               "annotations": [
                 {
                   "type": "serial",
@@ -654,20 +679,180 @@
               "projectName": "chrome",
               "results": [
                 {
-                  "workerIndex": -1,
-                  "parallelIndex": -1,
-                  "status": "skipped",
-                  "duration": 0,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 204492,
                   "errors": [],
-                  "stdout": [],
+                  "stdout": [
+                    {
+                      "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                    },
+                    {
+                      "text": "Login successful for S09PwAut25Ex_02\n"
+                    },
+                    {
+                      "text": "[S8:W0] Login successful for S09PwAut25Ex_02\n"
+                    },
+                    {
+                      "text": "Trying to add an examinee at URL: https://stage.riversidescore.com/\n"
+                    },
+                    {
+                      "text": "Examinee ID N67951A7050\n"
+                    },
+                    {
+                      "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N67951A7050/dataFiles/Score_DataExport_AutoFilter_Template_N67951A7050.csv successfully.\n"
+                    },
+                    {
+                      "text": "Successfully added an Examinee  ID =N67951A7050 FirstName=Christina LastName =N67951A7050 Age = 06/17/2022\n"
+                    },
+                    {
+                      "text": "Found 62 checkboxes\n"
+                    },
+                    {
+                      "text": "Selected test: Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "Successfully selected examinee: N67951A7050\n"
+                    },
+                    {
+                      "text": "Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "selected ssp is = 16478|Preschool to Grade 2|\n"
+                    },
+                    {
+                      "text": "Item 1\n"
+                    },
+                    {
+                      "text": "Item 2\n"
+                    },
+                    {
+                      "text": "Item 3\n"
+                    },
+                    {
+                      "text": "Item 4\n"
+                    },
+                    {
+                      "text": "Item 5\n"
+                    },
+                    {
+                      "text": "Item 6\n"
+                    },
+                    {
+                      "text": "Item 7\n"
+                    },
+                    {
+                      "text": "Item 8\n"
+                    },
+                    {
+                      "text": "Item 9\n"
+                    },
+                    {
+                      "text": "Item 10\n"
+                    },
+                    {
+                      "text": "Item 11\n"
+                    },
+                    {
+                      "text": "Item 12\n"
+                    },
+                    {
+                      "text": "Item 13\n"
+                    },
+                    {
+                      "text": "Item 14\n"
+                    },
+                    {
+                      "text": "Item 15\n"
+                    },
+                    {
+                      "text": "Item 16\n"
+                    },
+                    {
+                      "text": "Item 17\n"
+                    },
+                    {
+                      "text": "Item 18\n"
+                    },
+                    {
+                      "text": "Item 19\n"
+                    },
+                    {
+                      "text": "Item 20\n"
+                    },
+                    {
+                      "text": "Item 21\n"
+                    },
+                    {
+                      "text": "Item 22\n"
+                    },
+                    {
+                      "text": "Item 23\n"
+                    },
+                    {
+                      "text": "Item 24\n"
+                    },
+                    {
+                      "text": "Item 25\n"
+                    },
+                    {
+                      "text": "Item 26\n"
+                    },
+                    {
+                      "text": "Item 27\n"
+                    },
+                    {
+                      "text": "Item 28\n"
+                    },
+                    {
+                      "text": "Item 29\n"
+                    },
+                    {
+                      "text": "Item 30\n"
+                    },
+                    {
+                      "text": "Item 31\n"
+                    },
+                    {
+                      "text": "Item 32\n"
+                    },
+                    {
+                      "text": "Item 33\n"
+                    },
+                    {
+                      "text": "Item 34\n"
+                    },
+                    {
+                      "text": "Item 35\n"
+                    },
+                    {
+                      "text": "Item 36\n"
+                    }
+                  ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-17T09:20:45.415Z",
-                  "annotations": [],
-                  "attachments": []
+                  "startTime": "2026-12-17T14:41:50.197Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Generated wLookUp Filter Template (N67951A7050)",
+                      "contentType": "text/csv",
+                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-bf991-st-data-for-InProgress-sets-chrome/attachments/Generated-wLookUp-Filter-Template-N67951A7050--01684e30137ab075810d2a16fd39157793cf16bb.csv"
+                    }
+                  ]
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "ed18dc26dc5c1351a836-b7a74be7d72e70cf862a",
@@ -685,7 +870,7 @@
           ],
           "tests": [
             {
-              "timeout": 600000,
+              "timeout": 900000,
               "annotations": [
                 {
                   "type": "serial",
@@ -701,20 +886,87 @@
               "projectName": "chrome",
               "results": [
                 {
-                  "workerIndex": -1,
-                  "parallelIndex": -1,
-                  "status": "skipped",
-                  "duration": 0,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 143590,
                   "errors": [],
-                  "stdout": [],
+                  "stdout": [
+                    {
+                      "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                    },
+                    {
+                      "text": "Login successful for S09PwAut25Ex_02\n"
+                    },
+                    {
+                      "text": "[S8:W0] Login successful for S09PwAut25Ex_02\n"
+                    },
+                    {
+                      "text": "Trying to add an examinee at URL: https://stage.riversidescore.com/\n"
+                    },
+                    {
+                      "text": "Examinee ID N50048A97163\n"
+                    },
+                    {
+                      "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N50048A97163/dataFiles/Score_DataExport_AutoFilter_Template_N50048A97163.csv successfully.\n"
+                    },
+                    {
+                      "text": "Successfully added an Examinee  ID =N50048A97163 FirstName=Lori LastName =N50048A97163 Age = 12/17/2024\n"
+                    },
+                    {
+                      "text": "Found 62 checkboxes\n"
+                    },
+                    {
+                      "text": "Selected test: Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "Successfully selected examinee: N50048A97163\n"
+                    },
+                    {
+                      "text": "Academic Vocabulary\n"
+                    },
+                    {
+                      "text": "selected ssp is = 16478|Preschool to Grade 2|\n"
+                    },
+                    {
+                      "text": "Item 1\n"
+                    },
+                    {
+                      "text": "Item 2\n"
+                    },
+                    {
+                      "text": "Item 3\n"
+                    },
+                    {
+                      "text": "Item 4\n"
+                    },
+                    {
+                      "text": "Item 5\n"
+                    }
+                  ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-17T09:20:45.415Z",
-                  "annotations": [],
-                  "attachments": []
+                  "startTime": "2026-12-17T14:45:14.734Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Generated wLookUp Filter Template (N50048A97163)",
+                      "contentType": "text/csv",
+                      "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/functional-dashboard-testA-4ae11-est-data-for-Submitted-sets-chrome/attachments/Generated-wLookUp-Filter-Template-N50048A97163--4e22f1e4cc52fc0dcefb0bf716da3939df1345fa.csv"
+                    }
+                  ]
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "ed18dc26dc5c1351a836-36caeb061099a043f544",
@@ -732,7 +984,7 @@
           ],
           "tests": [
             {
-              "timeout": 600000,
+              "timeout": 480000,
               "annotations": [
                 {
                   "type": "serial",
@@ -757,20 +1009,111 @@
               "projectName": "chrome",
               "results": [
                 {
-                  "workerIndex": -1,
-                  "parallelIndex": -1,
-                  "status": "skipped",
-                  "duration": 0,
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 276582,
                   "errors": [],
-                  "stdout": [],
+                  "stdout": [
+                    {
+                      "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                    },
+                    {
+                      "text": "Login successful for S09PwAut25AH\n"
+                    },
+                    {
+                      "text": "[S8:W0] Login successful for S09PwAut25AH\n"
+                    },
+                    {
+                      "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
+                    },
+                    {
+                      "text": "Login successful for S09PwAut25Ex_02\n"
+                    },
+                    {
+                      "text": "[S8:W0] Login successful for S09PwAut25Ex_02\n"
+                    }
+                  ],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-17T09:20:45.415Z",
-                  "annotations": [],
+                  "steps": [
+                    {
+                      "title": "Verify submitted test set has 90 Days left to edit and verify hover text on dashboard and examinee screen",
+                      "duration": 27547
+                    },
+                    {
+                      "title": "Examiner:- Verify we can not edit the examinee name or test set when the status is \"In Progress\"",
+                      "duration": 35323
+                    },
+                    {
+                      "title": "Examiner:- Expire In Progress test to achieve - assignment line has gone to its greyed out inactive state after the 90-day editing window has passed and these assignments cannot be launched for status \"In Progress\"",
+                      "duration": 29069
+                    },
+                    {
+                      "title": "Examiner:- Verify test assignment line has gone to its inactive state and \"generate reports\" icon is visible",
+                      "duration": 12444
+                    },
+                    {
+                      "title": "Examiner:- Verify test assignment Expired popup and click \"NO\" button",
+                      "duration": 101
+                    },
+                    {
+                      "title": "Examiner:- Verify test assignment Expired popup and click \"YES\" button will open \"Create a Report\" pop up",
+                      "duration": 7279
+                    },
+                    {
+                      "title": "Examiner:- Verify \"Expired\" status turns to \"Closed\" and subscription subtest count is increased, Also verify Hovertext on \"Earlier Date of testing\"",
+                      "duration": 14198
+                    },
+                    {
+                      "title": "Examiner:- Verify test assignment line has gone to its inactive state and \"generate reports\" icon is visible at Examinee management page",
+                      "duration": 8294
+                    },
+                    {
+                      "title": "Examiner:- Verify test assignment Expired popup and click \"YES\" button will open \"Create a Report\" pop up at Examinee General Info popup and consumes a subtest",
+                      "duration": 16452
+                    },
+                    {
+                      "title": "Examiner:- Verify Delete Test Assignment functionality \"Inprogress\" When clicked \"No\"",
+                      "duration": 21212
+                    },
+                    {
+                      "title": "Examiner:- Verify Delete Test Assignment functionality \"Inprogress\" When clicked \"Proceed\"",
+                      "duration": 19423
+                    },
+                    {
+                      "title": "Examiner:- Verify Delete Test Assignment functionality is not visible for \"Submitted\"",
+                      "duration": 5138
+                    },
+                    {
+                      "title": "AH:- Verify ah cant delete examiner \"Inprogress\" test assignment",
+                      "duration": 15274
+                    }
+                  ],
+                  "startTime": "2026-12-17T14:47:38.351Z",
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts",
+                        "line": 0,
+                        "column": 0
+                      }
+                    },
+                    {
+                      "type": "original user story, automation user story",
+                      "description": "24006_24067_24927_26988_27345_29976_28792, 28823_29687_30275_30670",
+                      "location": {
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/functional/dashboard/testAssignments_B.spec.ts",
+                        "line": 75,
+                        "column": 1
+                      }
+                    }
+                  ],
                   "attachments": []
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "ed18dc26dc5c1351a836-856fcf7f0a9195f6efdf",
@@ -783,11 +1126,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-17T09:16:19.347Z",
-    "duration": 266191.944,
-    "expected": 1,
-    "skipped": 3,
-    "unexpected": 1,
+    "startTime": "2026-12-17T14:36:33.033Z",
+    "duration": 942720.511,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
     "flaky": 0
   }
 }

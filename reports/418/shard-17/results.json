@@ -419,7 +419,7 @@
           "specs": [
             {
               "title": "For Ages 4 to 6 - Test Items Score Entry With All Maximum Score Conduct test and validate report",
-              "ok": false,
+              "ok": true,
               "tags": [
                 "SWRTFL",
                 "TestDe",
@@ -436,36 +436,9 @@
                     {
                       "workerIndex": 0,
                       "parallelIndex": 0,
-                      "status": "failed",
-                      "duration": 433916,
-                      "error": {
-                        "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n",
-                        "stack": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/SWRTFL_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)",
-                        "location": {
-                          "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
-                          "column": 26,
-                          "line": 166
-                        },
-                        "snippet": "   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time"
-                      },
-                      "errors": [
-                        {
-                          "location": {
-                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
-                            "column": 26,
-                            "line": 166
-                          },
-                          "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/SWRTFL_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
-                        },
-                        {
-                          "location": {
-                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
-                            "column": 8,
-                            "line": 1522
-                          },
-                          "message": "Error: locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('span[class=\\'loading-icon\\']') to be hidden\u001b[22m\n\u001b[2m    10 × locator resolved to visible <span class=\"loading-icon\"></span>\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:1522\n\n  1520 |     await this.page\n  1521 |       .locator(\"span[class='loading-icon']\")\n> 1522 |       .waitFor({ state: \"hidden\", timeout: 8 * 60 * 1000 });\n       |        ^\n  1523 |   }\n  1524 |\n  1525 |   async verifyAllTheColumnsAreVisible(columnHeaders: string[]) {\n    at Wj5DashboardPage.waitForLoaderToDisappear (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:1522:8)\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:165:10)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/SWRTFL_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
-                        }
-                      ],
+                      "status": "passed",
+                      "duration": 481045,
+                      "errors": [],
                       "stdout": [
                         {
                           "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
@@ -489,57 +462,409 @@
                           "text": "Trying to add an Examinee \n\n"
                         },
                         {
-                          "text": "Trying to add an Examinee \n\n"
+                          "text": "Examinee ID N52639A31880\n"
                         },
                         {
-                          "text": "Trying to add an Examinee \n\n"
+                          "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/dataFiles/Test_DataExport_AutoFilter_Template_N52639A31880.csv successfully.\n"
+                        },
+                        {
+                          "text": "Successfully added an Examinee  ID =N52639A31880 FirstName=Eugene LastName =N52639A31880 Age = 12/17/2021\n"
+                        },
+                        {
+                          "text": "Successfully selected examinee: N52639A31880\n"
+                        },
+                        {
+                          "text": "Attempt 1: Checking accept button readiness.\n"
+                        },
+                        {
+                          "text": "Accept button is enabled. Clicking now.\n"
+                        },
+                        {
+                          "text": "Sloth icon detected. Accept process completed.\n"
+                        },
+                        {
+                          "text": "Sentence Writing Fluency\n"
+                        },
+                        {
+                          "text": "Demonstration 1\n"
+                        },
+                        {
+                          "text": "Sample Item A, Trial 1\n"
+                        },
+                        {
+                          "text": "Sample Item B, Trial 1\n"
+                        },
+                        {
+                          "text": "Sample Item C, Trial 1\n"
+                        },
+                        {
+                          "text": "Test Introduction\n"
+                        },
+                        {
+                          "text": "Test Items\n"
+                        },
+                        {
+                          "text": "Time is up.\n"
+                        },
+                        {
+                          "text": "{\n  \u001b[32m'Demonstration 1'\u001b[39m: { RT: \u001b[33m0.006\u001b[39m, Delivered_Order: \u001b[33m0\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Sample Item A, Trial 1'\u001b[39m: { RT: \u001b[33m0.041\u001b[39m, Delivered_Order: \u001b[33m1\u001b[39m, Response: \u001b[32m'[Correct]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Sample Item B, Trial 1'\u001b[39m: { RT: \u001b[33m0.045\u001b[39m, Delivered_Order: \u001b[33m2\u001b[39m, Response: \u001b[32m'[Correct]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Sample Item C, Trial 1'\u001b[39m: { RT: \u001b[33m0.044\u001b[39m, Delivered_Order: \u001b[33m3\u001b[39m, Response: \u001b[32m'[Correct]'\u001b[39m, Score: \u001b[33m1\u001b[39m },\n  \u001b[32m'Test Introduction'\u001b[39m: { RT: \u001b[33m0.028\u001b[39m, Delivered_Order: \u001b[33m4\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Test Items'\u001b[39m: { RT: \u001b[33m0.006\u001b[39m, Delivered_Order: \u001b[33m5\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Page 2'\u001b[39m: { RT: \u001b[33m0.047\u001b[39m, Delivered_Order: \u001b[33m6\u001b[39m, Response: \u001b[32m'8'\u001b[39m, Score: \u001b[33m8\u001b[39m },\n  \u001b[32m'Page 3'\u001b[39m: { RT: \u001b[33m0.073\u001b[39m, Delivered_Order: \u001b[33m7\u001b[39m, Response: \u001b[32m'8'\u001b[39m, Score: \u001b[33m8\u001b[39m },\n  \u001b[32m'Page 4'\u001b[39m: { RT: \u001b[33m0.097\u001b[39m, Delivered_Order: \u001b[33m8\u001b[39m, Response: \u001b[32m'8'\u001b[39m, Score: \u001b[33m8\u001b[39m },\n  \u001b[32m'Page 5'\u001b[39m: { RT: \u001b[33m0.118\u001b[39m, Delivered_Order: \u001b[33m9\u001b[39m, Response: \u001b[32m'8'\u001b[39m, Score: \u001b[33m8\u001b[39m },\n  \u001b[32m'Page 6'\u001b[39m: { RT: \u001b[33m0.158\u001b[39m, Delivered_Order: \u001b[33m10\u001b[39m, Response: \u001b[32m'8'\u001b[39m, Score: \u001b[33m8\u001b[39m },\n  Total: { RT: \u001b[33m0.177\u001b[39m, Delivered_Order: \u001b[33m11\u001b[39m, Response: \u001b[32m'40'\u001b[39m, Score: \u001b[33m40\u001b[39m }\n}\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "Uploading template: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/dataFiles/Test_DataExport_AutoFilter_Template_N52639A31880.csv\n"
+                        },
+                        {
+                          "text": "Already on Report Library page, skipping navigation.\n"
+                        },
+                        {
+                          "text": "Looking for report row with name: Test_DataExport_AutoFilter_Template_N52639A31880\n"
+                        },
+                        {
+                          "text": "Download/Print click 1 of 2 for Test_DataExport_AutoFilter_Template_N52639A31880; waiting 90s for the file.\n"
+                        },
+                        {
+                          "text": "Download event on https://stage.riversidescore.com/home/reports/reportcenter/4 - suggestedFilename=\"Test_DataExport_AutoFilter_Template_N52639A31880.zip\"\n"
+                        },
+                        {
+                          "text": "Saving downloaded file to: generated/N52639A31880/downloads/testData_N52639A31880_Exports.zip\n"
+                        },
+                        {
+                          "text": "The download path and the extracted path locations are /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/downloads/testData_N52639A31880_Exports.zip and /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/downloads/extracted\n"
+                        },
+                        {
+                          "text": "File successfully extracted.\n"
+                        },
+                        {
+                          "text": "Looking for files matching SWRTFL.W5PA\n"
+                        },
+                        {
+                          "text": "Available files: SWRTFL.W5PA_2026_12_17.txt, manifest.txt\n"
+                        },
+                        {
+                          "text": "Found exact match: SWRTFL.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "requiredFileName /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/downloads/extracted/SWRTFL.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "Reading test data from: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/downloads/extracted/SWRTFL.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "Reading TXT content from: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N52639A31880/downloads/extracted/SWRTFL.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "returnValues =  {\n  \u001b[32m'Demonstration 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568961264'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Demonstration 1'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_DM1'\u001b[39m,\n    RT: \u001b[32m'2.095'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:16.140'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:39:18.237'\u001b[39m,\n    Delivered_Order: \u001b[32m'0'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Sample Item A, Trial 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568968572'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Sample Item A, Trial 1'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_SA1'\u001b[39m,\n    RT: \u001b[32m'2.111'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:18.257'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:39:20.370'\u001b[39m,\n    Delivered_Order: \u001b[32m'1'\u001b[39m,\n    Response: \u001b[32m'[Correct]'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Sample Item B, Trial 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568970775'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Sample Item B, Trial 1'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_SB1'\u001b[39m,\n    RT: \u001b[32m'2.093'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:20.393'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:39:22.487'\u001b[39m,\n    Delivered_Order: \u001b[32m'2'\u001b[39m,\n    Response: \u001b[32m'[Correct]'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Sample Item C, Trial 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568978395'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Sample Item C, Trial 1'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_SC1'\u001b[39m,\n    RT: \u001b[32m'2.094'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:22.507'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:39:24.600'\u001b[39m,\n    Delivered_Order: \u001b[32m'3'\u001b[39m,\n    Response: \u001b[32m'[Correct]'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Test Introduction'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568982465'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Test Introduction'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_FI1'\u001b[39m,\n    RT: \u001b[32m'2.028'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:24.623'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:39:26.653'\u001b[39m,\n    Delivered_Order: \u001b[32m'4'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Test Items'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568983819'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Test Items'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_IN1'\u001b[39m,\n    RT: \u001b[32m'300.166'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:39:26.673'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:44:26.840'\u001b[39m,\n    Delivered_Order: \u001b[32m'5'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Page 2'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568989830'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Page 2'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T01'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'6'\u001b[39m,\n    Response: \u001b[32m'8'\u001b[39m,\n    Score: \u001b[32m'8'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Page 3'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568991450'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Page 3'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T02'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'7'\u001b[39m,\n    Response: \u001b[32m'8'\u001b[39m,\n    Score: \u001b[32m'8'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Page 4'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'568996178'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Page 4'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T03'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'8'\u001b[39m,\n    Response: \u001b[32m'8'\u001b[39m,\n    Score: \u001b[32m'8'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Page 5'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'569004225'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Page 5'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T04'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'9'\u001b[39m,\n    Response: \u001b[32m'8'\u001b[39m,\n    Score: \u001b[32m'8'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Page 6'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570160758'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Page 6'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T05'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'10'\u001b[39m,\n    Response: \u001b[32m'8'\u001b[39m,\n    Score: \u001b[32m'8'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  Total: {\n    Examinee_ID: \u001b[32m'N52639A31880'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'SWRTFL.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'571837084'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Total'\u001b[39m,\n    Master_ID: \u001b[32m'SWRTFL_T06'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m''\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'11'\u001b[39m,\n    Response: \u001b[32m'40'\u001b[39m,\n    Score: \u001b[32m'40'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'714-404777'\u001b[39m,\n    Session_ID: \u001b[32m'dcFCtfbbs_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  }\n}\n"
+                        },
+                        {
+                          "text": "1 Examinee ID ->  value from the RunTime VS downloaded file is =  N52639A31880 <> N52639A31880\n"
+                        },
+                        {
+                          "text": "2 Examinee_CAMOS ->  value from the RunTime VS downloaded file is =  60 <> 60\n"
+                        },
+                        {
+                          "text": "3 TestStemForm ->  value from the RunTime VS downloaded file is =  SWRTFL.W5PA <> SWRTFL.W5PA\n"
+                        },
+                        {
+                          "text": "itemsData = {\n  \u001b[32m'Demonstration 1'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_DM1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568961264\u001b[39m\n  },\n  \u001b[32m'Sample Item A, Trial 1'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SA1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568968572\u001b[39m\n  },\n  \u001b[32m'Sample Item A, Trial 2'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SA2'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568969532\u001b[39m\n  },\n  \u001b[32m'Sample Item B, Trial 1'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SB1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568970775\u001b[39m\n  },\n  \u001b[32m'Sample Item B, Trial 2'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SB2'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568975259\u001b[39m\n  },\n  \u001b[32m'Sample Item C, Trial 1'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SC1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568978395\u001b[39m\n  },\n  \u001b[32m'Sample Item C, Trial 2'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_SC2'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568980510\u001b[39m\n  },\n  \u001b[32m'Test Introduction'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_FI1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568982465\u001b[39m\n  },\n  \u001b[32m'Test Items'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_IN1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568983819\u001b[39m\n  },\n  \u001b[32m'Page 2'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_T01'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568989830\u001b[39m\n  },\n  \u001b[32m'Page 3'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_T02'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568991450\u001b[39m\n  },\n  \u001b[32m'Page 4'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_T03'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m568996178\u001b[39m\n  },\n  \u001b[32m'Page 5'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_T04'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m569004225\u001b[39m\n  },\n  \u001b[32m'Page 6'\u001b[39m: {\n    Master_ID: \u001b[32m'SWRTFL_T05'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570160758\u001b[39m\n  },\n  Total: {\n    Master_ID: \u001b[32m'SWRTFL_T06'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571837084\u001b[39m\n  }\n}\n"
+                        },
+                        {
+                          "text": "---------------------Item_CMSID_Examiner-------------------\n"
+                        },
+                        {
+                          "text": "\n 568961264 === 568961264\n"
+                        },
+                        {
+                          "text": "\n 568968572 === 568968572\n"
+                        },
+                        {
+                          "text": "\n 568970775 === 568970775\n"
+                        },
+                        {
+                          "text": "\n 568978395 === 568978395\n"
+                        },
+                        {
+                          "text": "\n 568982465 === 568982465\n"
+                        },
+                        {
+                          "text": "\n 568983819 === 568983819\n"
+                        },
+                        {
+                          "text": "\n 568989830 === 568989830\n"
+                        },
+                        {
+                          "text": "\n 568991450 === 568991450\n"
+                        },
+                        {
+                          "text": "\n 568996178 === 568996178\n"
+                        },
+                        {
+                          "text": "\n 569004225 === 569004225\n"
+                        },
+                        {
+                          "text": "\n 570160758 === 570160758\n"
+                        },
+                        {
+                          "text": "\n 571837084 === 571837084\n"
+                        },
+                        {
+                          "text": "----------------Item_CMSID_Examinee-----------------\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "------------------Master_ID----------------------\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_DM1 === SWRTFL_DM1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_SA1 === SWRTFL_SA1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_SB1 === SWRTFL_SB1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_SC1 === SWRTFL_SC1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_FI1 === SWRTFL_FI1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_IN1 === SWRTFL_IN1\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T01 === SWRTFL_T01\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T02 === SWRTFL_T02\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T03 === SWRTFL_T03\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T04 === SWRTFL_T04\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T05 === SWRTFL_T05\n"
+                        },
+                        {
+                          "text": "\n SWRTFL_T06 === SWRTFL_T06\n"
+                        },
+                        {
+                          "text": "--------------RT------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.095\u001b[39m - \u001b[33m0.006\u001b[39m =  \u001b[33m2.0890000000000004\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.111\u001b[39m - \u001b[33m0.041\u001b[39m =  \u001b[33m2.0700000000000003\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.093\u001b[39m - \u001b[33m0.045\u001b[39m =  \u001b[33m2.048\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.094\u001b[39m - \u001b[33m0.044\u001b[39m =  \u001b[33m2.05\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.028\u001b[39m - \u001b[33m0.028\u001b[39m =  \u001b[33m2\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m300.166\u001b[39m - \u001b[33m0.006\u001b[39m =  \u001b[33m300.16\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.047\u001b[39m =  \u001b[33m0.047\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.073\u001b[39m =  \u001b[33m0.073\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.097\u001b[39m =  \u001b[33m0.097\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.118\u001b[39m =  \u001b[33m0.118\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.158\u001b[39m =  \u001b[33m0.158\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m0.177\u001b[39m =  \u001b[33m0.177\u001b[39m\n"
+                        },
+                        {
+                          "text": "--------------DeliveryOrder------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2\u001b[39m === \u001b[33m2\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3\u001b[39m === \u001b[33m3\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m4\u001b[39m === \u001b[33m4\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m5\u001b[39m === \u001b[33m5\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m6\u001b[39m === \u001b[33m6\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m7\u001b[39m === \u001b[33m7\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m9\u001b[39m === \u001b[33m9\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m10\u001b[39m === \u001b[33m10\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m11\u001b[39m === \u001b[33m11\u001b[39m\n"
+                        },
+                        {
+                          "text": "--------------Response------------------\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n [correct] === [correct]\n"
+                        },
+                        {
+                          "text": "\n [correct] === [correct]\n"
+                        },
+                        {
+                          "text": "\n [correct] === [correct]\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n 8 === 8\n"
+                        },
+                        {
+                          "text": "\n 8 === 8\n"
+                        },
+                        {
+                          "text": "\n 8 === 8\n"
+                        },
+                        {
+                          "text": "\n 8 === 8\n"
+                        },
+                        {
+                          "text": "\n 8 === 8\n"
+                        },
+                        {
+                          "text": "\n 40 === 40\n"
+                        },
+                        {
+                          "text": "--------------Score------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m40\u001b[39m === \u001b[33m40\u001b[39m\n"
                         }
                       ],
-                      "stderr": [
-                        {
-                          "text": "Attempt 1 for adding and assigning test to an examinee has failed. 2 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n"
-                        },
-                        {
-                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/SWRTFL_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'phnl@169'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'phnl@169'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499137624\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/SWRTFL_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
-                        },
-                        {
-                          "text": "Attempt 2 for adding and assigning test to an examinee has failed. 1 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
-                        },
-                        {
-                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/SWRTFL_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'phnl@181'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'phnl@181'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499288642\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/SWRTFL_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
-                        },
-                        {
-                          "text": "Attempt 3 for adding and assigning test to an examinee has failed. 0 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
-                        }
-                      ],
+                      "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-17T09:15:49.567Z",
+                      "startTime": "2026-12-17T14:37:06.029Z",
                       "annotations": [],
                       "attachments": [
                         {
-                          "name": "screenshot",
-                          "contentType": "image/png",
-                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-SWRTFL_Pub-a3d1d-ct-test-and-validate-report-chrome/test-failed-1.png"
+                          "name": "Generated testData Filter Template (N52639A31880)",
+                          "contentType": "text/csv",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-SWRTFL_Pub-a3d1d-ct-test-and-validate-report-chrome/attachments/Generated-testData-Filter-Template-N52639A31880--744ee066c8660016a518adb03a61c5b160479432.csv"
                         },
                         {
-                          "name": "error-context",
-                          "contentType": "text/markdown",
-                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-SWRTFL_Pub-a3d1d-ct-test-and-validate-report-chrome/error-context.md"
-                        },
-                        {
-                          "name": "trace",
+                          "name": "Downloaded Zip file",
                           "contentType": "application/zip",
-                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-SWRTFL_Pub-a3d1d-ct-test-and-validate-report-chrome/trace.zip"
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-SWRTFL_Pub-a3d1d-ct-test-and-validate-report-chrome/attachments/Downloaded-Zip-file-b427296cc68303eff93a34d96ee6cd900e794ea2.zip"
                         }
-                      ],
-                      "errorLocation": {
-                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
-                        "column": 26,
-                        "line": 166
-                      }
+                      ]
                     }
                   ],
-                  "status": "unexpected"
+                  "status": "expected"
                 }
               ],
               "id": "345c42602485c90ae78b-a2801813dd585f4ef93d",
@@ -581,36 +906,28 @@
                   "projectName": "chrome",
                   "results": [
                     {
-                      "workerIndex": 1,
+                      "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "failed",
-                      "duration": 430941,
+                      "duration": 241757,
                       "error": {
-                        "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n",
-                        "stack": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)",
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m23\u001b[39m\nReceived:    \u001b[31m14\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m23\u001b[39m\nReceived:    \u001b[31m14\u001b[39m\n    at Utils.validateAndAssert_DeliveryOrder (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/utils.ts:318:26)\n    at wj5TestDataExportPage.validateTheDownloadedReportWithRunTimeData (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_test.TestDataExport.page.ts:1407:22)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:132:13)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)",
                         "location": {
-                          "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                          "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/utils.ts",
                           "column": 26,
-                          "line": 166
+                          "line": 318
                         },
-                        "snippet": "   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time"
+                        "snippet": "   at ../utils/utils.ts:318\n\n  316 |         const Do2: number = Number(obj2[key].Delivered_Order);\n  317 |\n> 318 |         expect.soft(Do1).toBeGreaterThanOrEqual(Do2);\n      |                          ^\n  319 |\n  320 |         console.log(\"\\n\", Do1, \"===\", Do2);\n  321 |         RawValueLogger.log(`  [DeliveryOrder]: \"${key}\":  \"${Do1}\", = \"${Do2}\"`);"
                       },
                       "errors": [
                         {
                           "location": {
-                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/utils.ts",
                             "column": 26,
-                            "line": 166
+                            "line": 318
                           },
-                          "message": "TimeoutError: locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:166\n\n  164 |\n  165 |     this.waitForLoaderToDisappear();\n> 166 |     await this.examinees.click();\n      |                          ^\n  167 |     this.waitForLoaderToDisappear();\n  168 |\n  169 |     await this.page.waitForTimeout(3000); // facing issues at ad examinee even after the API check so added the time\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:166:26)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
-                        },
-                        {
-                          "location": {
-                            "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
-                            "column": 8,
-                            "line": 1522
-                          },
-                          "message": "Error: locator.waitFor: Target page, context or browser has been closed\nCall log:\n\u001b[2m  - waiting for locator('span[class=\\'loading-icon\\']') to be hidden\u001b[22m\n\n\n   at ../pages/wj5_dashBoard.page.ts:1522\n\n  1520 |     await this.page\n  1521 |       .locator(\"span[class='loading-icon']\")\n> 1522 |       .waitFor({ state: \"hidden\", timeout: 8 * 60 * 1000 });\n       |        ^\n  1523 |   }\n  1524 |\n  1525 |   async verifyAllTheColumnsAreVisible(columnHeaders: string[]) {\n    at Wj5DashboardPage.waitForLoaderToDisappear (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:1522:8)\n    at Wj5DashboardPage.addNewExamineeAndUpdateTheTemplate (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts:165:10)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:40:15)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m23\u001b[39m\nReceived:    \u001b[31m14\u001b[39m\n\n   at ../utils/utils.ts:318\n\n  316 |         const Do2: number = Number(obj2[key].Delivered_Order);\n  317 |\n> 318 |         expect.soft(Do1).toBeGreaterThanOrEqual(Do2);\n      |                          ^\n  319 |\n  320 |         console.log(\"\\n\", Do1, \"===\", Do2);\n  321 |         RawValueLogger.log(`  [DeliveryOrder]: \"${key}\":  \"${Do1}\", = \"${Do2}\"`);\n    at Utils.validateAndAssert_DeliveryOrder (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/utils.ts:318:26)\n    at wj5TestDataExportPage.validateTheDownloadedReportWithRunTimeData (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_test.TestDataExport.page.ts:1407:22)\n    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:132:13)\n    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)"
                         }
                       ],
                       "stdout": [
@@ -621,7 +938,7 @@
                           "text": "Login successful for 07PwAut25AH\n"
                         },
                         {
-                          "text": "[S17:W1] Login successful for 07PwAut25AH\n"
+                          "text": "[S17:W0] Login successful for 07PwAut25AH\n"
                         },
                         {
                           "text": "Loading credentials from CREDENTIAL_SET env var: Aut_Eng_01\n"
@@ -630,39 +947,629 @@
                           "text": "Login successful for 07PwAut25Ex_01\n"
                         },
                         {
-                          "text": "[S17:W1] Login successful for 07PwAut25Ex_01\n"
+                          "text": "[S17:W0] Login successful for 07PwAut25Ex_01\n"
                         },
                         {
                           "text": "Trying to add an Examinee \n\n"
                         },
                         {
-                          "text": "Trying to add an Examinee \n\n"
+                          "text": "Examinee ID N89594A95045\n"
                         },
                         {
-                          "text": "Trying to add an Examinee \n\n"
+                          "text": "Data has been written to the /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/dataFiles/Test_DataExport_AutoFilter_Template_N89594A95045.csv successfully.\n"
+                        },
+                        {
+                          "text": "Successfully added an Examinee  ID =N89594A95045 FirstName=Muriel LastName =N89594A95045 Age = 12/17/2021\n"
+                        },
+                        {
+                          "text": "Successfully selected examinee: N89594A95045\n"
+                        },
+                        {
+                          "text": "Attempt 1: Checking accept button readiness.\n"
+                        },
+                        {
+                          "text": "Accept button is enabled. Clicking now.\n"
+                        },
+                        {
+                          "text": "Sloth icon detected. Accept process completed.\n"
+                        },
+                        {
+                          "text": "Written Language Samples\n"
+                        },
+                        {
+                          "text": "selected ssp is = 22639|Ages 5 to 7|22640,22641\n"
+                        },
+                        {
+                          "text": "Current Screen: Introduction 1\n"
+                        },
+                        {
+                          "text": "Current Screen: Introduction 2\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 1\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 2\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 3\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 4\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 5\n"
+                        },
+                        {
+                          "text": "Current Screen: Introduction 3\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 6\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 7\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 8\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 9\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 10\n"
+                        },
+                        {
+                          "text": "Current Screen: \n"
+                        },
+                        {
+                          "text": "Current Screen: Item 11\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 12\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 13\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 14\n"
+                        },
+                        {
+                          "text": "Current Screen: Item 15\n"
+                        },
+                        {
+                          "text": "Current Screen: \n"
+                        },
+                        {
+                          "text": "Current Screen: Test Complete\n"
+                        },
+                        {
+                          "text": "Final Data: {\n  \u001b[32m'Introduction 1'\u001b[39m: { RT: \u001b[33m1.02\u001b[39m, Delivered_Order: \u001b[33m0\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Introduction 2'\u001b[39m: { RT: \u001b[33m1.022\u001b[39m, Delivered_Order: \u001b[33m1\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 1'\u001b[39m: {\n    RT: \u001b[33m0.049\u001b[39m,\n    Delivered_Order: \u001b[33m2\u001b[39m,\n    Response: \u001b[32m'The response is a single word that accurately identifies the picture. The word is reasonable and recognizable (e.g., sn. su, snn, snu, sun, son). Accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. Ignore extra letters.'\u001b[39m,\n    Score: \u001b[33m1\u001b[39m\n  },\n  \u001b[32m'Item 2'\u001b[39m: {\n    RT: \u001b[33m0.048\u001b[39m,\n    Delivered_Order: \u001b[33m3\u001b[39m,\n    Response: \u001b[32m'The response begins with c or k, or with the correct letter for any other reasonable responses. The word that is recognizable (e.g., ca, cr, cra, kar, ka, kr, kra). Accept letter reversals (e.g., reversed c). Accept letter transpositions, but the response must begin with correct letter.'\u001b[39m,\n    Score: \u001b[33m1\u001b[39m\n  },\n  \u001b[32m'Item 3'\u001b[39m: {\n    RT: \u001b[33m0.059\u001b[39m,\n    Delivered_Order: \u001b[33m4\u001b[39m,\n    Response: \u001b[32m'The response identifies the man as a king, prince, or any reasonable synonym. The word is recongizable. The response begins with the correct letter or the correct letter sound (i.e., /k/ or hard /c/). Accept letter reversals (e.g., q for p). Accept letter transpositions, but the response must begin with the correct letter.'\u001b[39m,\n    Score: \u001b[33m1\u001b[39m\n  },\n  \u001b[32m'Item 4'\u001b[39m: {\n    RT: \u001b[33m0.055\u001b[39m,\n    Delivered_Order: \u001b[33m5\u001b[39m,\n    Response: \u001b[32m'The response is a single word that identifies store or reasonable synonym. The word is recognizable (e.g., store/stor, market/markit, mart/mrt, shop/shp). Accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. Ignore extra letters.'\u001b[39m,\n    Score: \u001b[33m1\u001b[39m\n  },\n  \u001b[32m'Item 5'\u001b[39m: {\n    RT: \u001b[33m0.05\u001b[39m,\n    Delivered_Order: \u001b[33m6\u001b[39m,\n    Response: \u001b[32m'The response contains two words, one indicating that the object is a ball and the other describing the ball. Both words are recognizable (e.g., soccer (sawker) ball (bal, dall), round (rond, rownd) ball (bal, dall), big ball (big bal). Both words begin with the correct letters. Accept letter reversals (e.g., d for b).'\u001b[39m,\n    Score: \u001b[33m1\u001b[39m\n  },\n  \u001b[32m'Introduction 3'\u001b[39m: { RT: \u001b[33m1.021\u001b[39m, Delivered_Order: \u001b[33m7\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 6'\u001b[39m: { RT: \u001b[33m1.019\u001b[39m, Delivered_Order: \u001b[33m8\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 7'\u001b[39m: { RT: \u001b[33m1.03\u001b[39m, Delivered_Order: \u001b[33m9\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 8'\u001b[39m: { RT: \u001b[33m1.02\u001b[39m, Delivered_Order: \u001b[33m10\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 9'\u001b[39m: { RT: \u001b[33m1.022\u001b[39m, Delivered_Order: \u001b[33m11\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 10'\u001b[39m: { RT: \u001b[33m1.02\u001b[39m, Delivered_Order: \u001b[33m12\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Block B Total'\u001b[39m: { RT: \u001b[33m8.078\u001b[39m, Delivered_Order: \u001b[33m15\u001b[39m, Response: \u001b[32m'10'\u001b[39m, Score: \u001b[33m10\u001b[39m },\n  \u001b[32m'Item 11'\u001b[39m: { RT: \u001b[33m1.024\u001b[39m, Delivered_Order: \u001b[33m22\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 12'\u001b[39m: { RT: \u001b[33m1.027\u001b[39m, Delivered_Order: \u001b[33m23\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 13'\u001b[39m: { RT: \u001b[33m1.025\u001b[39m, Delivered_Order: \u001b[33m24\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 14'\u001b[39m: { RT: \u001b[33m1.023\u001b[39m, Delivered_Order: \u001b[33m25\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Item 15'\u001b[39m: { RT: \u001b[33m1.021\u001b[39m, Delivered_Order: \u001b[33m26\u001b[39m, Response: \u001b[32m''\u001b[39m, Score: \u001b[33m0\u001b[39m },\n  \u001b[32m'Block C Total'\u001b[39m: { RT: \u001b[33m8.071\u001b[39m, Delivered_Order: \u001b[33m17\u001b[39m, Response: \u001b[32m'10'\u001b[39m, Score: \u001b[33m10\u001b[39m }\n}\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "My Test Assignments is visible\n"
+                        },
+                        {
+                          "text": "Uploading template: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/dataFiles/Test_DataExport_AutoFilter_Template_N89594A95045.csv\n"
+                        },
+                        {
+                          "text": "Already on Report Library page, skipping navigation.\n"
+                        },
+                        {
+                          "text": "Looking for report row with name: Test_DataExport_AutoFilter_Template_N89594A95045\n"
+                        },
+                        {
+                          "text": "Download/Print click 1 of 2 for Test_DataExport_AutoFilter_Template_N89594A95045; waiting 90s for the file.\n"
+                        },
+                        {
+                          "text": "Download event on https://stage.riversidescore.com/home/reports/reportcenter/4 - suggestedFilename=\"Test_DataExport_AutoFilter_Template_N89594A95045.zip\"\n"
+                        },
+                        {
+                          "text": "Saving downloaded file to: generated/N89594A95045/downloads/testData_N89594A95045_Exports.zip\n"
+                        },
+                        {
+                          "text": "The download path and the extracted path locations are /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/downloads/testData_N89594A95045_Exports.zip and /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/downloads/extracted\n"
+                        },
+                        {
+                          "text": "File successfully extracted.\n"
+                        },
+                        {
+                          "text": "Looking for files matching WRTSMP.W5PA\n"
+                        },
+                        {
+                          "text": "Available files: WRTSMP.W5PA_2026_12_17.txt, manifest.txt\n"
+                        },
+                        {
+                          "text": "Found exact match: WRTSMP.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "requiredFileName /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/downloads/extracted/WRTSMP.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "Reading test data from: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/downloads/extracted/WRTSMP.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "Reading TXT content from: /__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/generated/N89594A95045/downloads/extracted/WRTSMP.W5PA_2026_12_17.txt\n"
+                        },
+                        {
+                          "text": "returnValues =  {\n  \u001b[32m'Introduction 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570878311'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Introduction 1'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_IN1'\u001b[39m,\n    RT: \u001b[32m'3.115'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:23.600'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:26.717'\u001b[39m,\n    Delivered_Order: \u001b[32m'0'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Introduction 2'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570879751'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Introduction 2'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_IN2'\u001b[39m,\n    RT: \u001b[32m'3.032'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:26.750'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:29.783'\u001b[39m,\n    Delivered_Order: \u001b[32m'1'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 1'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570882275'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570858875'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 1'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_001'\u001b[39m,\n    RT: \u001b[32m'2.088'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:29.817'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:31.907'\u001b[39m,\n    Delivered_Order: \u001b[32m'2'\u001b[39m,\n    Response: \u001b[32m'<p>The response is a single word that accurately identifies the picture. The word is reasonable and recognizable (e.g., sn. su, snn, snu, <span style=\"font-style:italic\">sun, son</span>). Accept letter reversals (e.g., reversed <span style=\"font-style:italic\">s</span>), letter transpositions, and misspellings. Ignore extra letters.</p>'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 2'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570883242'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570859224'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 2'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_037'\u001b[39m,\n    RT: \u001b[32m'2.078'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:31.940'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:34.020'\u001b[39m,\n    Delivered_Order: \u001b[32m'3'\u001b[39m,\n    Response: \u001b[32m'<p>The response begins with <span style=\"font-style:italic\">c</span> or <span style=\"font-style:italic\">k</span>, or with the correct letter for any other reasonable responses. The word that is recognizable (e.g., ca, cr, cra, kar, ka, kr, kra). Accept letter reversals (e.g., reversed <span style=\"font-style:italic\">c</span>). Accept letter transpositions, but the response must begin with correct letter.</p>'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 3'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570885515'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570859789'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 3'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_005'\u001b[39m,\n    RT: \u001b[32m'2.107'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:34.053'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:36.160'\u001b[39m,\n    Delivered_Order: \u001b[32m'4'\u001b[39m,\n    Response: \u001b[32m'<p>The response identifies the man as a <span style=\"font-style:italic\">king, prince</span>, or any reasonable synonym. The word is recongizable. The response begins with the correct letter or the correct letter sound (i.e., /k/ or hard /c/). Accept letter reversals (e.g., <span style=\"font-style:italic\">q</span> for <span style=\"font-style:italic\">p</span>). Accept letter transpositions, but the response must begin with the correct letter.</p>'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 4'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570886473'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570860955'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 4'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_006'\u001b[39m,\n    RT: \u001b[32m'2.092'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:36.193'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:38.287'\u001b[39m,\n    Delivered_Order: \u001b[32m'5'\u001b[39m,\n    Response: \u001b[32m'<p>The response is a single word that identifies <span style=\"font-style:italic\">store</span> or reasonable synonym. The word is recognizable (e.g., <span style=\"font-style:italic\">store/stor, market/markit, mart/mrt, shop/shp</span>). Accept letter reversals (e.g., reversed <span style=\"font-style:italic\">s</span>), letter transpositions, and misspellings. Ignore extra letters.</p>'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 5'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570890885'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570862177'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 5'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_045'\u001b[39m,\n    RT: \u001b[32m'2.082'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:38.320'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:40.403'\u001b[39m,\n    Delivered_Order: \u001b[32m'6'\u001b[39m,\n    Response: \u001b[32m'<p>The response contains two words, one indicating that the object is a ball and the other describing the ball. Both words are recognizable (e.g., soccer (sawker) ball (bal, dall), round (rond, rownd) ball (bal, dall), big ball (big bal). Both words begin with the correct letters. Accept letter reversals (e.g., <span style=\"font-style:italic\">d</span> for <span style=\"font-style:italic\">b</span>).</p>'\u001b[39m,\n    Score: \u001b[32m'1'\u001b[39m,\n    UPRFlag: \u001b[32m'3'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Introduction 3'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570898172'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570863446'\u001b[39m,\n    Item_Heading: \u001b[32m'Introduction 3'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_IN3'\u001b[39m,\n    RT: \u001b[32m'3.041'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:40.427'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:43.467'\u001b[39m,\n    Delivered_Order: \u001b[32m'7'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 6'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570901405'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570869486'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 6'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_046'\u001b[39m,\n    RT: \u001b[32m'3.045'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:43.487'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:46.533'\u001b[39m,\n    Delivered_Order: \u001b[32m'8'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 7'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570911696'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570870518'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 7'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_016'\u001b[39m,\n    RT: \u001b[32m'3.044'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:46.557'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:49.600'\u001b[39m,\n    Delivered_Order: \u001b[32m'9'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 8'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570914690'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570873665'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 8'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_047'\u001b[39m,\n    RT: \u001b[32m'3.043'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:49.623'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:52.667'\u001b[39m,\n    Delivered_Order: \u001b[32m'10'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 9'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570922113'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 9'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_015'\u001b[39m,\n    RT: \u001b[32m'3.033'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:52.700'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:55.733'\u001b[39m,\n    Delivered_Order: \u001b[32m'11'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 10'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570923671'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 10'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_055'\u001b[39m,\n    RT: \u001b[32m'3.034'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:55.767'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:47:58.800'\u001b[39m,\n    Delivered_Order: \u001b[32m'12'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Block B Total'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'571640864'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Block B Total'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_T02'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:58.947'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'16'\u001b[39m,\n    Response: \u001b[32m'10'\u001b[39m,\n    Score: \u001b[32m'10'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Block C Total'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'571642171'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Block C Total'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_T04'\u001b[39m,\n    RT: \u001b[32m''\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:47:58.947'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m''\u001b[39m,\n    Delivered_Order: \u001b[32m'18'\u001b[39m,\n    Response: \u001b[32m'10'\u001b[39m,\n    Score: \u001b[32m'10'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 11'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570924497'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 11'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_014'\u001b[39m,\n    RT: \u001b[32m'5.051'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:48:09.313'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:48:14.367'\u001b[39m,\n    Delivered_Order: \u001b[32m'23'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 12'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570925191'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m'570877465'\u001b[39m,\n    Item_Heading: \u001b[32m'Item 12'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_048'\u001b[39m,\n    RT: \u001b[32m'3.043'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:48:14.387'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:48:17.430'\u001b[39m,\n    Delivered_Order: \u001b[32m'14'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 13'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570927569'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 13'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_022'\u001b[39m,\n    RT: \u001b[32m'3.033'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:48:17.467'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:48:20.497'\u001b[39m,\n    Delivered_Order: \u001b[32m'25'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 14'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570927832'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 14'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_018'\u001b[39m,\n    RT: \u001b[32m'3.032'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:48:20.533'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:48:23.567'\u001b[39m,\n    Delivered_Order: \u001b[32m'26'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  },\n  \u001b[32m'Item 15'\u001b[39m: {\n    Examinee_ID: \u001b[32m'N89594A95045'\u001b[39m,\n    Examinee_CAMOS: \u001b[32m'60'\u001b[39m,\n    Examinee_DemogFlags: \u001b[32m'M  5'\u001b[39m,\n    Examiner_ID: \u001b[32m''\u001b[39m,\n    TestStemForm: \u001b[32m'WRTSMP.W5PA'\u001b[39m,\n    Item_CMSID_Examiner: \u001b[32m'570930974'\u001b[39m,\n    Item_CMSID_Examinee: \u001b[32m''\u001b[39m,\n    Item_Heading: \u001b[32m'Item 15'\u001b[39m,\n    Master_ID: \u001b[32m'WRTSMP_025'\u001b[39m,\n    RT: \u001b[32m'3.034'\u001b[39m,\n    ItemTimeStamp: \u001b[32m'2026-12-17 09:48:23.597'\u001b[39m,\n    ItemEndTimeStamp: \u001b[32m'2026-12-17 09:48:26.633'\u001b[39m,\n    Delivered_Order: \u001b[32m'27'\u001b[39m,\n    Response: \u001b[32m''\u001b[39m,\n    Score: \u001b[32m'0'\u001b[39m,\n    UPRFlag: \u001b[32m'0'\u001b[39m,\n    QFlag: \u001b[32m'-1'\u001b[39m,\n    Assignment_ID: \u001b[32m'709-404799'\u001b[39m,\n    Session_ID: \u001b[32m'dcFsmVrRG_26.12.17'\u001b[39m,\n    Active: \u001b[32m'1'\u001b[39m\n  }\n}\n"
+                        },
+                        {
+                          "text": "4 Examinee ID ->  value from the RunTime VS downloaded file is =  N89594A95045 <> N89594A95045\n"
+                        },
+                        {
+                          "text": "5 Examinee_CAMOS ->  value from the RunTime VS downloaded file is =  60 <> 60\n"
+                        },
+                        {
+                          "text": "6 TestStemForm ->  value from the RunTime VS downloaded file is =  WRTSMP.W5PA <> WRTSMP.W5PA\n"
+                        },
+                        {
+                          "text": "itemsData = {\n  \u001b[32m'Introduction 1'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_IN1'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570878311\u001b[39m\n  },\n  \u001b[32m'Introduction 2'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_IN2'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570879751\u001b[39m\n  },\n  \u001b[32m'Item 1'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_001'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570858875\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570882275\u001b[39m\n  },\n  \u001b[32m'Item 2'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_037'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570859224\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570883242\u001b[39m\n  },\n  \u001b[32m'Item 3'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_005'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570859789\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570885515\u001b[39m\n  },\n  \u001b[32m'Item 4'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_006'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570860955\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570886473\u001b[39m\n  },\n  \u001b[32m'Item 5'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_045'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570862177\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570890885\u001b[39m\n  },\n  \u001b[32m'Introduction 3'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_IN3'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570863446\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570898172\u001b[39m\n  },\n  \u001b[32m'Item 6'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_046'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570869486\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570901405\u001b[39m\n  },\n  \u001b[32m'Item 7'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_016'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570870518\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570911696\u001b[39m\n  },\n  \u001b[32m'Item 8'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_047'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570873665\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570914690\u001b[39m\n  },\n  \u001b[32m'Item 9'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_015'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570922113\u001b[39m\n  },\n  \u001b[32m'Item 10'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_055'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570923671\u001b[39m\n  },\n  \u001b[32m'Items 6–10 Score Entry'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T01'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571087094\u001b[39m\n  },\n  \u001b[32m'Block B Total'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T02'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571640864\u001b[39m\n  },\n  \u001b[32m'Item 11'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_014'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570924497\u001b[39m\n  },\n  \u001b[32m'Item 12'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_048'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[33m570877465\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570925191\u001b[39m\n  },\n  \u001b[32m'Item 13'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_022'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570927569\u001b[39m\n  },\n  \u001b[32m'Item 14'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_018'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570927832\u001b[39m\n  },\n  \u001b[32m'Item 15'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_025'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570930974\u001b[39m\n  },\n  \u001b[32m'Items 11–15 Score Entry'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T03'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571087576\u001b[39m\n  },\n  \u001b[32m'Block C Total'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T04'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571642171\u001b[39m\n  },\n  \u001b[32m'Item 16'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_028'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[32m' '\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570932160\u001b[39m\n  },\n  \u001b[32m'Item 17'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_026'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570933515\u001b[39m\n  },\n  \u001b[32m'Item 18'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_060'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570937650\u001b[39m\n  },\n  \u001b[32m'Item 19'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_056'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570939734\u001b[39m\n  },\n  \u001b[32m'Item 20'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_071'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570947016\u001b[39m\n  },\n  \u001b[32m'Items 16–20 Score Entry'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T05'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571089240\u001b[39m\n  },\n  \u001b[32m'Block D Total'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T06'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571642233\u001b[39m\n  },\n  \u001b[32m'Item 21'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_021'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570951728\u001b[39m\n  },\n  \u001b[32m'Item 22'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_031'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570952193\u001b[39m\n  },\n  \u001b[32m'Item 23'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_024'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570960990\u001b[39m\n  },\n  \u001b[32m'Item 24'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_034'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570963730\u001b[39m\n  },\n  \u001b[32m'Item 25'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_035'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m570965775\u001b[39m\n  },\n  \u001b[32m'Items 21–25 Score Entry'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T07'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571092020\u001b[39m\n  },\n  \u001b[32m'Block E Total'\u001b[39m: {\n    Master_ID: \u001b[32m'WRTSMP_T08'\u001b[39m,\n    ItemCode_Examinee_PUB: \u001b[90mundefined\u001b[39m,\n    ItemCode_Examiner_PUB: \u001b[33m571645546\u001b[39m\n  }\n}\n"
+                        },
+                        {
+                          "text": "---------------------Item_CMSID_Examiner-------------------\n"
+                        },
+                        {
+                          "text": "\n 570878311 === 570878311\n"
+                        },
+                        {
+                          "text": "\n 570879751 === 570879751\n"
+                        },
+                        {
+                          "text": "\n 570882275 === 570882275\n"
+                        },
+                        {
+                          "text": "\n 570883242 === 570883242\n"
+                        },
+                        {
+                          "text": "\n 570885515 === 570885515\n"
+                        },
+                        {
+                          "text": "\n 570886473 === 570886473\n"
+                        },
+                        {
+                          "text": "\n 570890885 === 570890885\n"
+                        },
+                        {
+                          "text": "\n 570898172 === 570898172\n"
+                        },
+                        {
+                          "text": "\n 570901405 === 570901405\n"
+                        },
+                        {
+                          "text": "\n 570911696 === 570911696\n"
+                        },
+                        {
+                          "text": "\n 570914690 === 570914690\n"
+                        },
+                        {
+                          "text": "\n 570922113 === 570922113\n"
+                        },
+                        {
+                          "text": "\n 570923671 === 570923671\n"
+                        },
+                        {
+                          "text": "\n 571640864 === 571640864\n"
+                        },
+                        {
+                          "text": "\n 571642171 === 571642171\n"
+                        },
+                        {
+                          "text": "\n 570924497 === 570924497\n"
+                        },
+                        {
+                          "text": "\n 570925191 === 570925191\n"
+                        },
+                        {
+                          "text": "\n 570927569 === 570927569\n"
+                        },
+                        {
+                          "text": "\n 570927832 === 570927832\n"
+                        },
+                        {
+                          "text": "\n 570930974 === 570930974\n"
+                        },
+                        {
+                          "text": "----------------Item_CMSID_Examinee-----------------\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n 570858875 === 570858875\n"
+                        },
+                        {
+                          "text": "\n 570859224 === 570859224\n"
+                        },
+                        {
+                          "text": "\n 570859789 === 570859789\n"
+                        },
+                        {
+                          "text": "\n 570860955 === 570860955\n"
+                        },
+                        {
+                          "text": "\n 570862177 === 570862177\n"
+                        },
+                        {
+                          "text": "\n 570863446 === 570863446\n"
+                        },
+                        {
+                          "text": "\n 570869486 === 570869486\n"
+                        },
+                        {
+                          "text": "\n 570870518 === 570870518\n"
+                        },
+                        {
+                          "text": "\n 570873665 === 570873665\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n 570877465 === 570877465\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "------------------Master_ID----------------------\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_IN1 === WRTSMP_IN1\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_IN2 === WRTSMP_IN2\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_001 === WRTSMP_001\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_037 === WRTSMP_037\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_005 === WRTSMP_005\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_006 === WRTSMP_006\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_045 === WRTSMP_045\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_IN3 === WRTSMP_IN3\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_046 === WRTSMP_046\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_016 === WRTSMP_016\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_047 === WRTSMP_047\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_015 === WRTSMP_015\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_055 === WRTSMP_055\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_T02 === WRTSMP_T02\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_T04 === WRTSMP_T04\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_014 === WRTSMP_014\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_048 === WRTSMP_048\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_022 === WRTSMP_022\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_018 === WRTSMP_018\n"
+                        },
+                        {
+                          "text": "\n WRTSMP_025 === WRTSMP_025\n"
+                        },
+                        {
+                          "text": "--------------RT------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.115\u001b[39m - \u001b[33m1.02\u001b[39m =  \u001b[33m2.095\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.032\u001b[39m - \u001b[33m1.022\u001b[39m =  \u001b[33m2.01\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.088\u001b[39m - \u001b[33m0.049\u001b[39m =  \u001b[33m2.039\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.078\u001b[39m - \u001b[33m0.048\u001b[39m =  \u001b[33m2.03\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.107\u001b[39m - \u001b[33m0.059\u001b[39m =  \u001b[33m2.048\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.092\u001b[39m - \u001b[33m0.055\u001b[39m =  \u001b[33m2.037\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2.082\u001b[39m - \u001b[33m0.05\u001b[39m =  \u001b[33m2.032\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.041\u001b[39m - \u001b[33m1.021\u001b[39m =  \u001b[33m2.02\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.045\u001b[39m - \u001b[33m1.019\u001b[39m =  \u001b[33m2.026\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.044\u001b[39m - \u001b[33m1.03\u001b[39m =  \u001b[33m2.0140000000000002\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.043\u001b[39m - \u001b[33m1.02\u001b[39m =  \u001b[33m2.023\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.033\u001b[39m - \u001b[33m1.022\u001b[39m =  \u001b[33m2.011\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.034\u001b[39m - \u001b[33m1.02\u001b[39m =  \u001b[33m2.014\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m8.078\u001b[39m =  \u001b[33m8.078\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m - \u001b[33m8.071\u001b[39m =  \u001b[33m8.071\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m5.051\u001b[39m - \u001b[33m1.024\u001b[39m =  \u001b[33m4.027\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.043\u001b[39m - \u001b[33m1.027\u001b[39m =  \u001b[33m2.016\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.033\u001b[39m - \u001b[33m1.025\u001b[39m =  \u001b[33m2.008\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.032\u001b[39m - \u001b[33m1.023\u001b[39m =  \u001b[33m2.0090000000000003\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3.034\u001b[39m - \u001b[33m1.021\u001b[39m =  \u001b[33m2.013\u001b[39m\n"
+                        },
+                        {
+                          "text": "--------------DeliveryOrder------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m2\u001b[39m === \u001b[33m2\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m3\u001b[39m === \u001b[33m3\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m4\u001b[39m === \u001b[33m4\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m5\u001b[39m === \u001b[33m5\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m6\u001b[39m === \u001b[33m6\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m7\u001b[39m === \u001b[33m7\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m8\u001b[39m === \u001b[33m8\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m9\u001b[39m === \u001b[33m9\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m10\u001b[39m === \u001b[33m10\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m11\u001b[39m === \u001b[33m11\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m12\u001b[39m === \u001b[33m12\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m16\u001b[39m === \u001b[33m15\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m18\u001b[39m === \u001b[33m17\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m23\u001b[39m === \u001b[33m22\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m14\u001b[39m === \u001b[33m23\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m25\u001b[39m === \u001b[33m24\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m26\u001b[39m === \u001b[33m25\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m27\u001b[39m === \u001b[33m26\u001b[39m\n"
+                        },
+                        {
+                          "text": "--------------Response------------------\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n the response is a single word that accurately identifies the picture. the word is reasonable and recognizable (e.g., sn. su, snn, snu, sun, son). accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. ignore extra letters. === the response is a single word that accurately identifies the picture. the word is reasonable and recognizable (e.g., sn. su, snn, snu, sun, son). accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. ignore extra letters.\n"
+                        },
+                        {
+                          "text": "\n the response begins with c or k, or with the correct letter for any other reasonable responses. the word that is recognizable (e.g., ca, cr, cra, kar, ka, kr, kra). accept letter reversals (e.g., reversed c). accept letter transpositions, but the response must begin with correct letter. === the response begins with c or k, or with the correct letter for any other reasonable responses. the word that is recognizable (e.g., ca, cr, cra, kar, ka, kr, kra). accept letter reversals (e.g., reversed c). accept letter transpositions, but the response must begin with correct letter.\n"
+                        },
+                        {
+                          "text": "\n the response identifies the man as a king, prince, or any reasonable synonym. the word is recongizable. the response begins with the correct letter or the correct letter sound (i.e., /k/ or hard /c/). accept letter reversals (e.g., q for p). accept letter transpositions, but the response must begin with the correct letter. === the response identifies the man as a king, prince, or any reasonable synonym. the word is recongizable. the response begins with the correct letter or the correct letter sound (i.e., /k/ or hard /c/). accept letter reversals (e.g., q for p). accept letter transpositions, but the response must begin with the correct letter.\n"
+                        },
+                        {
+                          "text": "\n the response is a single word that identifies store or reasonable synonym. the word is recognizable (e.g., store/stor, market/markit, mart/mrt, shop/shp). accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. ignore extra letters. === the response is a single word that identifies store or reasonable synonym. the word is recognizable (e.g., store/stor, market/markit, mart/mrt, shop/shp). accept letter reversals (e.g., reversed s), letter transpositions, and misspellings. ignore extra letters.\n"
+                        },
+                        {
+                          "text": "\n the response contains two words, one indicating that the object is a ball and the other describing the ball. both words are recognizable (e.g., soccer (sawker) ball (bal, dall), round (rond, rownd) ball (bal, dall), big ball (big bal). both words begin with the correct letters. accept letter reversals (e.g., d for b). === the response contains two words, one indicating that the object is a ball and the other describing the ball. both words are recognizable (e.g., soccer (sawker) ball (bal, dall), round (rond, rownd) ball (bal, dall), big ball (big bal). both words begin with the correct letters. accept letter reversals (e.g., d for b).\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n 10 === 10\n"
+                        },
+                        {
+                          "text": "\n 10 === 10\n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "\n  === \n"
+                        },
+                        {
+                          "text": "--------------Score------------------\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m1\u001b[39m === \u001b[33m1\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m10\u001b[39m === \u001b[33m10\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m10\u001b[39m === \u001b[33m10\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
+                        },
+                        {
+                          "text": "\n \u001b[33m0\u001b[39m === \u001b[33m0\u001b[39m\n"
                         }
                       ],
-                      "stderr": [
-                        {
-                          "text": "Attempt 1 for adding and assigning test to an examinee has failed. 2 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Add Examinee\\']')\u001b[22m\n\u001b[2m    - locator resolved to <button tabindex=\"0\" id=\"add-examinee-fromHome\" class=\"blue-button-no-margin\">Add Examinee</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\n"
-                        },
-                        {
-                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/WRTSMP_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'cggo@169'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'cggo@169'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499584024\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
-                        },
-                        {
-                          "text": "Attempt 2 for adding and assigning test to an examinee has failed. 1 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
-                        },
-                        {
-                          "text": "Error while navigating to URL:  page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\u001b[22m\n\n    at Wj5LoginPage.gotoUrl \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/pages/wj5_login.page.ts:37:23\u001b[90m)\u001b[39m\n    at pRetry.retries \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39msrc/tests/test_dataExport/WRTSMP_Pub.spec.ts:38:13\u001b[90m)\u001b[39m\n    at RetryOperation._fn \u001b[90m(/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/\u001b[39mnode_modules/\u001b[4mp-retry\u001b[24m/index.js:55:20\u001b[90m)\u001b[39m {\n  log: [\n    \u001b[32m'  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"'\u001b[39m\n  ],\n  name: \u001b[32m'TimeoutError'\u001b[39m,\n  [\u001b[32mSymbol(step)\u001b[39m]: {\n    stack: [ \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m, \u001b[36m[Object]\u001b[39m ],\n    category: \u001b[32m'pw:api'\u001b[39m,\n    title: \u001b[32m'Navigate'\u001b[39m,\n    subtitle: \u001b[32m'stage.riversidescore.com/home'\u001b[39m,\n    params: { url: \u001b[32m'https://stage.riversidescore.com/home'\u001b[39m },\n    group: \u001b[90mundefined\u001b[39m,\n    stepId: \u001b[32m'cggo@181'\u001b[39m,\n    boxedStack: \u001b[90mundefined\u001b[39m,\n    steps: [],\n    attachmentIndices: [],\n    info: TestStepInfoImpl {\n      annotations: [],\n      _testInfo: \u001b[36m[TestInfoImpl]\u001b[39m,\n      _stepId: \u001b[32m'cggo@181'\u001b[39m,\n      _title: \u001b[32m'Navigate'\u001b[39m,\n      _parentStep: \u001b[90mundefined\u001b[39m,\n      skip: \u001b[36m[Function (anonymous)]\u001b[39m\n    },\n    complete: \u001b[36m[Function: complete]\u001b[39m,\n    endWallTime: \u001b[33m1797499735028\u001b[39m,\n    error: {\n      message: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m,\n      stack: \u001b[32m'TimeoutError: page.goto: Timeout 60000ms exceeded.\\n'\u001b[39m +\n        \u001b[32m'Call log:\\n'\u001b[39m +\n        \u001b[32m'\\x1B[2m  - navigating to \"https://stage.riversidescore.com/home\", waiting until \"load\"\\x1B[22m\\n'\u001b[39m +\n        \u001b[32m'\\n'\u001b[39m +\n        \u001b[32m'    at Wj5LoginPage.gotoUrl (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_login.page.ts:37:23)\\n'\u001b[39m +\n        \u001b[32m'    at pRetry.retries (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/tests/test_dataExport/WRTSMP_Pub.spec.ts:38:13)\\n'\u001b[39m +\n        \u001b[32m'    at RetryOperation._fn (/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/node_modules/p-retry/index.js:55:20)'\u001b[39m,\n      cause: \u001b[90mundefined\u001b[39m\n    }\n  }\n}\n"
-                        },
-                        {
-                          "text": "Attempt 3 for adding and assigning test to an examinee has failed. 0 retries left. locator.click: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Examinees\\']')\u001b[22m\n\n"
-                        }
-                      ],
+                      "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-17T09:23:15.531Z",
+                      "startTime": "2026-12-17T14:45:07.564Z",
                       "annotations": [],
                       "attachments": [
+                        {
+                          "name": "Generated testData Filter Template (N89594A95045)",
+                          "contentType": "text/csv",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-WRTSMP_Pub-478a2-ct-test-and-validate-report-chrome/attachments/Generated-testData-Filter-Template-N89594A95045--16b221873db259852a896dee32e84aa253e6fc51.csv"
+                        },
+                        {
+                          "name": "Downloaded Zip file",
+                          "contentType": "application/zip",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-WRTSMP_Pub-478a2-ct-test-and-validate-report-chrome/attachments/Downloaded-Zip-file-a57cfa4e369e16d9d1afa84be7402d0a3fcb7a1a.zip"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/test-results/test_dataExport-WRTSMP_Pub-478a2-ct-test-and-validate-report-chrome/test-failed-2.png"
+                        },
                         {
                           "name": "screenshot",
                           "contentType": "image/png",
@@ -680,9 +1587,9 @@
                         }
                       ],
                       "errorLocation": {
-                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/pages/wj5_dashBoard.page.ts",
+                        "file": "/__w/WJ-5_Pub_Runner/WJ-5_Pub_Runner/src/utils/utils.ts",
                         "column": 26,
-                        "line": 166
+                        "line": 318
                       }
                     }
                   ],
@@ -701,11 +1608,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-17T09:15:40.867Z",
-    "duration": 895527.992,
-    "expected": 0,
+    "startTime": "2026-12-17T14:36:56.638Z",
+    "duration": 750905.714,
+    "expected": 1,
     "skipped": 0,
-    "unexpected": 2,
+    "unexpected": 1,
     "flaky": 0
   }
 }
